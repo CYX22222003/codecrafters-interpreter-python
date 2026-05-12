@@ -1,0 +1,7 @@
+// String concatenation and variables
+var greeting = "Hello";
+var name = "Lox";
+print greeting + ", " + name + "!";
+
+var repeated = "ha" + "ha" + "ha";
+print repeated;

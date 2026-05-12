@@ -1,0 +1,14 @@
+// Logical operators: and, or, not
+print true and false;
+print true or false;
+print !true;
+print !false;
+print !nil;
+
+// Short-circuit: or returns first truthy value
+print nil or "fallback";
+print "first" or "second";
+
+// Short-circuit: and returns first falsy value
+print false and "never";
+print "yes" and "also yes";

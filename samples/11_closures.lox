@@ -1,0 +1,21 @@
+// Closures capture their enclosing environment
+fun makeCounter() {
+    var count = 0;
+    fun increment() {
+        count = count + 1;
+        return count;
+    }
+    return increment;
+}
+
+var counter = makeCounter();
+print counter();  // 1
+print counter();  // 2
+print counter();  // 3
+
+// Two independent counters
+var c1 = makeCounter();
+var c2 = makeCounter();
+print c1();  // 1
+print c2();  // 1
+print c1();  // 2

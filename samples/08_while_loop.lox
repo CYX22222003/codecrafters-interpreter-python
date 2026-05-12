@@ -1,0 +1,17 @@
+// While loop: count down and accumulate
+var i = 1;
+var sum = 0;
+while (i <= 5) {
+    sum = sum + i;
+    i = i + 1;
+}
+print sum;  // 15
+
+// Print first 5 powers of 2
+var n = 1;
+var count = 0;
+while (count < 5) {
+    print n;
+    n = n * 2;
+    count = count + 1;
+}

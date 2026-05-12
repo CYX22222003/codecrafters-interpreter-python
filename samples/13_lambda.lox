@@ -1,0 +1,17 @@
+// Lambda (anonymous) expressions
+var double = lambda(x) : x * 2;
+print double(5);   // 10
+print double(21);  // 42
+
+// Lambda passed as an argument (higher-order)
+fun apply(f, value) {
+    return f(value);
+}
+
+print apply(lambda(x) : x * x, 9);  // 81
+print apply(lambda(x) : x + "!", "hello");  // hello!
+
+// Lambda stored and reused
+var negate = lambda(x) : -x;
+print negate(7);   // -7
+print negate(-3);  // 3

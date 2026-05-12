@@ -1,0 +1,14 @@
+// Ternary / conditional expression: condition ? consequent : alternate
+var x = 10;
+print x > 5 ? "big" : "small";   // big
+print x < 5 ? "big" : "small";   // small
+
+// Nested ternary
+var score = 85;
+var grade = score >= 90 ? "A" : score >= 75 ? "B" : score >= 60 ? "C" : "F";
+print grade;  // B
+
+// Ternary inside expression
+var abs = lambda(n) : n >= 0 ? n : -n;
+print abs(-42);  // 42
+print abs(7);    // 7

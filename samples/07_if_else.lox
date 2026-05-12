@@ -1,0 +1,20 @@
+// If / else if / else branching
+var score = 75;
+
+if (score >= 90) {
+    print "A";
+} else if (score >= 75) {
+    print "B";
+} else if (score >= 60) {
+    print "C";
+} else {
+    print "F";
+}
+
+// Truthiness: nil and false are falsy, everything else is truthy
+if (0) {
+    print "zero is truthy";
+}
+if ("") {
+    print "empty string is truthy";
+}

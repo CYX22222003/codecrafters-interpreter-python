@@ -1,0 +1,11 @@
+// For loop: basic iteration
+for (var i = 0; i < 5; i = i + 1) {
+    print i;
+}
+
+// For loop computing factorial of 6
+var result = 1;
+for (var k = 1; k <= 6; k = k + 1) {
+    result = result * k;
+}
+print result;  // 720

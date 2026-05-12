@@ -1,0 +1,22 @@
+// Built-in list operations: list, indexAt, length, updateAt, append
+var xs = list(10, 20, 30, 40, 50);
+
+print length(xs);      // 5
+print indexAt(xs, 0);  // 10
+print indexAt(xs, 4);  // 50
+
+// Mutate an element
+updateAt(xs, 2, 99);
+print indexAt(xs, 2);  // 99
+
+// Append a new element
+append(xs, 60);
+print length(xs);      // 6
+print indexAt(xs, 5);  // 60
+
+// Iterate with a for loop
+var i = 0;
+while (i < length(xs)) {
+    print indexAt(xs, i);
+    i = i + 1;
+}

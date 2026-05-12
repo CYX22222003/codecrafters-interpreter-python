@@ -1,0 +1,11 @@
+// Variable declaration and assignment
+var x = 10;
+var y = 20;
+print x + y;
+
+x = x + 5;
+print x;
+
+var msg = "before";
+msg = "after";
+print msg;
